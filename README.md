@@ -84,8 +84,11 @@ set of cases.
 Every release of this repository carries the report of the reference code as
 `conformance-report.json`, with build provenance
 (`gh attestation verify conformance-report.json --repo home-mandate/spec`). To have your
-classes shown as passed on [home-mandate.org/implementations](https://home-mandate.org/implementations/),
-attach your report to a release the same way and link it with its SHA-256 in the list.
+classes shown as passed on [home-mandate.org/status](https://home-mandate.org/status/),
+attach your report to a release of your repository the same way, built and attested by a
+workflow of that repository, and add the release with the report's SHA-256 to
+`status.lock.json` of the site
+([how](https://github.com/home-mandate/home-mandate.org/blob/main/CONTRIBUTING.md#add-an-implementation)).
 
 ## Licenses
 
