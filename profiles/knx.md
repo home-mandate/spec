@@ -60,7 +60,9 @@ Everything above is a **proposal**. It becomes a resource once a human has taken
 nobody has taken over is not in the resource directory, and a request for it is denied.
 
 Taking over is meant to be quick. The household sees one list, grouped by room, floor or kind, and
-takes over a whole group with one action. It covers exactly the entries that were shown.
+takes over a whole group with one action, up to the whole house. The action covers exactly the
+entries that were shown, and never those of the last row below. Next to it stands in plain words
+what it does.
 
 | Proposal | Examples | Taken over |
 |---|---|---|
@@ -77,7 +79,9 @@ A name never decides alone. Words such as "lamp" or "gate" sort the proposals; t
 human on the list that shows them is what removes or avoids the critical marking (SPEC-v0
 section 3.4).
 
-Taking a resource over gives no agent any right. What an agent may do is in its mandate.
+Taking a resource over changes no mandate. What an agent may do is in its mandate, but a rule that
+is already there can cover the new resource at once, for example a rule for all lights. The
+household is told so before it takes the resource over (SPEC-v0 section 3.4).
 
 ## Identifiers
 
